@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "updated_at": "2026-11-27",
+  "files": [
+    { "name": "mantra_Sangrah.json", "version": 1 },
+    { "name": "arti_Sangrah.json", "version": 1 },
+    { "name": "chalisa_Sangrah.json", "version": 1 },
+    { "name": "navratriKe_9din.json", "version": 1 },
+    { "name": "Hanuman_Sangrah.json", "version": 1 },
+    { "name": "prathana.json", "version": 1 },
+    { "name": "Stotra.json", "version": 1 },
+    { "name": "bhajan_Sangrah.json", "version": 1 },
+    { "name": "durga_Saptashati.json", "version": 1 },
+    { "name": "katha.json", "version": 1 }
+  ]
+}
